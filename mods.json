@@ -79,14 +79,14 @@
     {
       "id": "hallgarthcars",
       "name": "Hallgarth's Cars",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "author": "Hallgarth, Njurse; thanks Commando52Colton",
       "description": "Hallgarth's Pontiac Firebird as a BAKE car bank (HALLGRTH): the updated Firebird model with its own paint pages, wheels and sounds. Clean, damaged and low LODs. Enable and play: carhacks registers the bank on its own (JERICHO 0.13.4+).",
-      "file": "packages/hallgarthcars-0.1.5.zip",
-      "sha256": "0b4b51e41791fbf7db74935e6ea10b4484d90c3689e0855d813b876d5d8f24f9",
+      "file": "packages/hallgarthcars-0.1.6.zip",
+      "sha256": "662f59319f92d36c72ece0ded05227eee403c06e719a6d75858291a3db9ea689",
       "interface": 3,
       "default_enabled": false,
-      "size": 157832,
+      "size": 115876,
       "requires": [
         "carhacks"
       ]
